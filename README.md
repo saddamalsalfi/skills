@@ -43,8 +43,8 @@ ecosystem.
 | # | Skill | Category | Repository |
 |:---:|---|---|---|
 | 01 | Secure Software by Design | Application Security | [View Repository](https://github.com/saddamalsalfi/secure-software-by-design) |
-| 02 | Laravel 13 Local Development Setup | Environment Setup | [View Project](./laravel-skills-localsetup) |
-| 03 | Laravel Multilingual Implementation | Internationalization | [View Project](./laravel-skills-multilingual) |
+| 02 | Laravel 13 Local Development Setup | Environment Setup | [View Repository](https://github.com/saddamalsalfi/laravel-skills-localsetup) |
+| 03 | Laravel Multilingual Implementation | Internationalization | [View Repository](https://github.com/saddamalsalfi/laravel-skills-multilingual) |
 | 04 | Laravel Packages and Themes | Framework Extensions | [View Repository](https://github.com/saddamalsalfi/laravel-packages-and-themes) |
 | 05 | WordPress Plugins and Themes | CMS Development | [View Repository](https://github.com/saddamalsalfi/wordpress-plugins-and-themes) |
 | 06 | Moodle Plugins and Themes | LMS Development | [View Repository](https://github.com/saddamalsalfi/moodle-plugins-and-themes) |
@@ -269,6 +269,17 @@ ecosystem.
 ## 🚀 Getting Started
 
 ### Clone the central workspace
+#### Laravel 13 Local Development Setup
+
+```bash
+git clone https://github.com/saddamalsalfi/laravel-skills-localsetup.git
+```
+
+#### Laravel Multilingual Implementation
+
+```bash
+git clone https://github.com/saddamalsalfi/laravel-skills-multilingual.git
+```
 
 ```bash
 git clone https://github.com/saddamalsalfi/skills.git
@@ -336,6 +347,20 @@ Zenodo records.
 ---
 
 ## 🤝 Contributing
+
+Before submitting a contribution, please review our
+[Contribution Guidelines](CONTRIBUTING.md).
+
+The guide covers:
+
+- AI agent skill development standards.
+- Recommended repository structures.
+- Documentation requirements.
+- Testing and validation procedures.
+- Secure software development practices.
+- Commit conventions and collaborative authorship.
+- Pull request submission requirements.
+- Academic and research contributions.
 
 Contributions that improve documentation, engineering practices,
 compatibility, and maintainability are welcome.
